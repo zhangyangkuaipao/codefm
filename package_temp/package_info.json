@@ -1,0 +1,31 @@
+{
+  "project_name": "文件脱敏工具",
+  "version": "1.0.0",
+  "resources_included": [
+    {
+      "path": "config.yaml",
+      "size_mb": 0.002
+    },
+    {
+      "path": "resources\\resource_manifest.json",
+      "size_mb": 0.001
+    },
+    {
+      "path": "resources\\dictionaries\\companies.txt",
+      "size_mb": 0.001
+    },
+    {
+      "path": "resources\\dictionaries\\locations.txt",
+      "size_mb": 0.001
+    },
+    {
+      "path": "resources\\dictionaries\\surnames.txt",
+      "size_mb": 0.001
+    },
+    {
+      "path": "resources\\dictionaries\\titles.txt",
+      "size_mb": 0.001
+    }
+  ],
+  "total_size_mb": 0.01
+}
